@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hermes-1 — Beautiful Things at Unsafe Speeds</title>
+    <meta
+      name="description"
+      content="Hermes-1 is a one-page experimental landing page: a mythic signal console for fast builders, curious systems, and impossible shortcuts."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <div class="grid"></div>
+
+    <header class="topbar panel">
+      <div class="brand">
+        <span class="brand-mark">◉</span>
+        <strong>HERMES-1</strong>
+      </div>
+      <nav>
+        <a href="#mission">Mission</a>
+        <a href="#systems">Systems</a>
+        <a href="#transmissions">Transmissions</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero panel" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow">Experimental App Project / One-Page Build</p>
+          <h1>Beautiful things at unsafe speeds.</h1>
+          <p class="lede">
+            Hermes-1 is a speculative interface for builders who trust instinct,
+            ship fast, and treat good taste like a systems primitive. Part launch page.
+            Part signal beacon. Part dare.
+          </p>
+
+          <div class="cta-row">
+            <a class="button primary" href="#transmissions">Open the signal</a>
+            <button class="button secondary" id="shuffle-theme" type="button">Shuffle theme</button>
+          </div>
+
+          <ul class="stats">
+            <li>
+              <span>Mode</span>
+              <strong>Mythic prototyping</strong>
+            </li>
+            <li>
+              <span>Latency</span>
+              <strong>Fast enough to feel rude</strong>
+            </li>
+            <li>
+              <span>Fuel</span>
+              <strong>Curiosity + taste</strong>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="orb-shell">
+            <div class="pulse"></div>
+            <div class="pulse pulse-b"></div>
+            <div class="ring ring-a"></div>
+            <div class="ring ring-b"></div>
+            <div class="ring ring-c"></div>
+            <div class="orb-core"></div>
+          </div>
+
+          <aside class="signal-card glass">
+            <p>Live signal</p>
+            <strong>Channel synchronized</strong>
+            <span>Picking up ambition, prototypes, and mild danger.</span>
+          </aside>
+        </div>
+      </section>
+
+      <section class="mission panel" id="mission">
+        <div>
+          <p class="section-label">Mission</p>
+          <h2>Build the thing before the room talks itself out of it.</h2>
+        </div>
+        <p>
+          Hermes-1 exists for a certain kind of momentum. The kind where an idea
+          lands hot, someone opens a blank file, and a few hours later there’s
+          something alive on-screen. Not perfect. Not committee-approved. Alive.
+        </p>
+      </section>
+
+      <section class="systems" id="systems">
+        <article class="systems-copy panel">
+          <p class="section-label">Core systems</p>
+          <h2>Fast loops. Strong taste. Zero apology.</h2>
+          <p>
+            The interface leans into a cosmic-console aesthetic: glass panels,
+            orbital geometry, terminal chatter, and interactive transmissions.
+            It’s half sci-fi shrine, half startup manifesto.
+          </p>
+        </article>
+
+        <article class="terminal glass">
+          <div class="terminal-head">
+            <span></span><span></span><span></span>
+          </div>
+          <div id="terminal-lines">
+            <p>&gt; channel opened: hermes-1</p>
+            <p>&gt; myth engine online</p>
+            <p>&gt; waiting for the next impossible shortcut</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="transmissions-wrap panel" id="transmissions">
+        <div class="transmissions-header">
+          <div>
+            <p class="section-label">Transmissions</p>
+            <h2>Pick a frequency.</h2>
+          </div>
+          <div class="quote-box glass" id="quote-box">
+            “Move fast. Stay curious. Ship the weird beautiful version first.”
+          </div>
+        </div>
+
+        <div class="transmissions-grid">
+          <article class="transmission active glass" data-quote="Move fast. Stay curious. Ship the weird beautiful version first.">
+            <span class="index">01</span>
+            <h3>Velocity</h3>
+            <p>Momentum matters. Friction gets one chance before it gets redesigned.</p>
+          </article>
+          <article class="transmission glass" data-quote="Taste is just debugging for aesthetics.">
+            <span class="index">02</span>
+            <h3>Taste</h3>
+            <p>Good design is not decoration. It’s compression for trust.</p>
+          </article>
+          <article class="transmission glass" data-quote="Curiosity is the only engine that scales without getting boring.">
+            <span class="index">03</span>
+            <h3>Curiosity</h3>
+            <p>Every interesting build starts with someone poking the edge of the map.</p>
+          </article>
+          <article class="transmission glass" data-quote="If the prototype feels a little dangerous, you’re probably close.">
+            <span class="index">04</span>
+            <h3>Risk</h3>
+            <p>Not reckless. Just alive enough to surprise you before lunch.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Hermes-1 / one-page experiment / made to feel like a signal from a better timeline.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
